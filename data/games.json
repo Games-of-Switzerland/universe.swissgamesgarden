@@ -1,6 +1,6 @@
 {
  "algorithm_version": 4,
- "updated": "2026-11-23T15:47:09Z",
+ "updated": "2026-12-07T16:46:00Z",
  "params": {
   "3": {
    "anchor_candidates": 5,
@@ -153857,6 +153857,191 @@
    }
   },
   {
+   "uuid": "215a6889-a69e-46c5-95ff-38ae52b87931",
+   "id": "2524",
+   "title": "Quiet Bloom",
+   "path": "/games/quiet-bloom",
+   "url": "https://swissgames.garden/games/quiet-bloom",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-12-02",
+    "platform": "Windows",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/QuietBloom01.jpg?h=d1cb525d&itok=u2yHNE3u",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/QuietBloom01.jpg?h=d1cb525d&itok=xrZ_qmXs",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/QuietBloom01.jpg?itok=n1-09O-Q"
+   },
+   "releases": [
+    {
+     "date": "2026-12-02",
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "TwoKats"
+   ],
+   "people": [
+    "Laurent Lejeune",
+    "Stéphane Lejeune",
+    "Laurent Lejeune",
+    "Stéphane Lejeune"
+   ],
+   "cantons": [
+    "Vaud"
+   ],
+   "locations": [
+    "Préverenges"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Casual"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Spanish",
+    "Czech",
+    "Japanese",
+    "Korean",
+    "Polish",
+    "Brazilian Portuguese",
+    "Portuguese",
+    "Simplified Chinese",
+    "Russian",
+    "Latin American Spanish",
+    "Traditional Chinese",
+    "Turkish",
+    "Ukrainian",
+    "Hungarian",
+    "Romanian",
+    "Thai",
+    "Vietnamese"
+   ],
+   "completeness": 6631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8433,
+    "cy": 0.3821,
+    "shine": 1.0,
+    "near": 0.762,
+    "extent": 28.72,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Quiet Bloom",
+      "parent": null,
+      "main": true,
+      "r": 3.44,
+      "twinkle": {
+       "phase": 6.24,
+       "rate": 1.071
+      },
+      "x": -9.0,
+      "y": 6.46
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": "2026-12-02",
+      "state": "released",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 4.88,
+       "rate": 0.711
+      },
+      "x": -24.07,
+      "y": 11.83
+     },
+     {
+      "kind": "studio",
+      "label": "TwoKats",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 0.557,
+       "rate": 0.942
+      },
+      "x": 12.45,
+      "y": -4.31
+     },
+     {
+      "kind": "person",
+      "label": "Laurent Lejeune",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 0.35,
+       "rate": 1.033
+      },
+      "x": 20.43,
+      "y": -14.57
+     },
+     {
+      "kind": "person",
+      "label": "Stéphane Lejeune",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 0.058,
+       "rate": 0.831
+      },
+      "x": 25.29,
+      "y": -2.3
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 0.725,
+       "rate": 1.224
+      },
+      "x": -25.12,
+      "y": 2.89
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ]
+   }
+  },
+  {
    "uuid": "25d6c207-bd48-4e7f-96f4-54edcc230ee5",
    "id": "1475",
    "title": "Swiftrace Canyon",
@@ -154054,6 +154239,188 @@
      [
       1,
       7
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "2b92255d-b083-4b60-9c3f-15baa431cd10",
+   "id": "2521",
+   "title": "Follyvale",
+   "path": "/games/follyvale",
+   "url": "https://swissgames.garden/games/follyvale",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-11-23",
+    "platform": "Mac OS",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/Follyvale01.jpg?h=d1cb525d&itok=WnEqbdYg",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/Follyvale01.jpg?h=d1cb525d&itok=0etVtkPh",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/Follyvale01.jpg?itok=vufPAljv"
+   },
+   "releases": [
+    {
+     "date": "2026-11-23",
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "released"
+    },
+    {
+     "date": "2026-11-23",
+     "platform": "Mac OS",
+     "slug": "mac_os",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "Anfinor Games"
+   ],
+   "people": [],
+   "cantons": [
+    "Zürich"
+   ],
+   "locations": [
+    "Zürich"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Puzzle",
+    "Point and Click"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Spanish",
+    "Arabic",
+    "Bulgarian",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "Finnish",
+    "Greek",
+    "Hungarian",
+    "Indonesian",
+    "Japanese",
+    "Korean",
+    "Norwegian",
+    "Polish",
+    "Brazilian Portuguese",
+    "Portuguese",
+    "Russian",
+    "Romanian",
+    "Latin American Spanish",
+    "Swedish",
+    "Thai",
+    "Traditional Chinese",
+    "Ukrainian",
+    "Turkish",
+    "Vietnamese"
+   ],
+   "completeness": 5641,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8034,
+    "cy": 0.8547,
+    "shine": 1.0,
+    "near": 0.648,
+    "extent": 29.1,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Follyvale",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 1.613,
+       "rate": 1.369
+      },
+      "x": -2.83,
+      "y": 3.92
+     },
+     {
+      "kind": "platform",
+      "label": "Mac OS",
+      "family": "pc",
+      "date": "2026-11-23",
+      "state": "released",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 2.919,
+       "rate": 1.599
+      },
+      "x": 12.87,
+      "y": 0.86
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": "2026-11-23",
+      "state": "released",
+      "parent": 1,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 0.904,
+       "rate": 0.649
+      },
+      "x": 10.99,
+      "y": -15.03
+     },
+     {
+      "kind": "studio",
+      "label": "Anfinor Games",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 4.492,
+       "rate": 0.591
+      },
+      "x": -26.83,
+      "y": 3.82
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 4.173,
+       "rate": 1.414
+      },
+      "x": 5.81,
+      "y": 6.44
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      4
      ]
     ]
    }
@@ -157870,6 +158237,206 @@
      [
       1,
       4
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "b1bba625-7283-489f-981d-d2d4958ff5ea",
+   "id": "2523",
+   "title": "Solvimus",
+   "path": "/games/solvimus",
+   "url": "https://swissgames.garden/games/solvimus",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-09-10",
+    "platform": "PS5",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/Solvimus01.jpg?h=d1cb525d&itok=NhMwsbVT",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/Solvimus01.jpg?h=d1cb525d&itok=79WC4Ewy",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/Solvimus01.jpg?itok=8kuM-T3r"
+   },
+   "releases": [
+    {
+     "date": "2026-09-10",
+     "platform": "PS5",
+     "slug": "ps5",
+     "state": "released"
+    },
+    {
+     "date": "2026-09-10",
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "Iocus"
+   ],
+   "people": [],
+   "cantons": [
+    "Zürich"
+   ],
+   "locations": [
+    "Zürich"
+   ],
+   "stores": [
+    "steam",
+    "epic",
+    "playstation"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Cooperation"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Spanish",
+    "Arabic",
+    "Simplified Chinese",
+    "Japanese",
+    "Korean",
+    "Polish",
+    "Russian",
+    "Latin American Spanish",
+    "Turkish",
+    "Brazilian Portuguese"
+   ],
+   "completeness": 5631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.7176,
+    "cy": 0.4041,
+    "shine": 1.0,
+    "near": 0.647,
+    "extent": 38.21,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Solvimus",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 4.658,
+       "rate": 0.454
+      },
+      "x": 11.72,
+      "y": -4.2
+     },
+     {
+      "kind": "platform",
+      "label": "PS5",
+      "family": "console",
+      "date": "2026-09-10",
+      "state": "released",
+      "parent": 0,
+      "r": 2.2,
+      "twinkle": {
+       "phase": 4.646,
+       "rate": 1.563
+      },
+      "x": -4.06,
+      "y": -1.57
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": "2026-09-10",
+      "state": "released",
+      "parent": 1,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 0.693,
+       "rate": 1.263
+      },
+      "x": -19.15,
+      "y": 3.76
+     },
+     {
+      "kind": "studio",
+      "label": "Iocus",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 0.319,
+       "rate": 0.549
+      },
+      "x": 35.6,
+      "y": -6.6
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 0.294,
+       "rate": 1.334
+      },
+      "x": 4.47,
+      "y": 1.29
+     },
+     {
+      "kind": "store",
+      "label": "epic",
+      "parent": 2,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 0.748,
+       "rate": 0.42
+      },
+      "x": -27.5,
+      "y": 0.39
+     },
+     {
+      "kind": "store",
+      "label": "playstation",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 1.341,
+       "rate": 0.907
+      },
+      "x": -1.06,
+      "y": 6.92
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      1,
+      6
      ]
     ]
    }
@@ -171256,6 +171823,174 @@
    }
   },
   {
+   "uuid": "4c23acdd-2242-4d47-bd0a-3535fdeb808e",
+   "id": "2510",
+   "title": "Dust till Dawn",
+   "path": "/games/dust-till-dawn",
+   "url": "https://swissgames.garden/games/dust-till-dawn",
+   "year": null,
+   "first_release": {
+    "date": null,
+    "platform": "Windows",
+    "state": "development"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/DustTillDawn01.jpg?h=4882e2c2&itok=CkQwvCVq",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/DustTillDawn01.jpg?h=4882e2c2&itok=xJGBKqSi",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/DustTillDawn01.jpg?itok=WNcweGHn"
+   },
+   "releases": [
+    {
+     "date": null,
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "development"
+    }
+   ],
+   "studios": [
+    "Mac n Cheese Games"
+   ],
+   "people": [
+    "Maaroof Fakhri",
+    "Max Bottega",
+    "Maaroof Fakhri",
+    "Max Bottega"
+   ],
+   "cantons": [
+    "Zürich",
+    "Foreign"
+   ],
+   "locations": [
+    "Zürich"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Horror"
+   ],
+   "languages": [
+    "English",
+    "Japanese",
+    "Simplified Chinese"
+   ],
+   "completeness": 6631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.84,
+    "cy": 0.743,
+    "shine": 1.0,
+    "near": 0.762,
+    "extent": 31.63,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Dust till Dawn",
+      "parent": null,
+      "main": true,
+      "r": 3.44,
+      "twinkle": {
+       "phase": 4.149,
+       "rate": 1.229
+      },
+      "x": 3.86,
+      "y": -9.38
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": null,
+      "state": "development",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 2.374,
+       "rate": 0.519
+      },
+      "x": 15.96,
+      "y": -19.85
+     },
+     {
+      "kind": "studio",
+      "label": "Mac n Cheese Games",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 0.605,
+       "rate": 1.372
+      },
+      "x": -10.82,
+      "y": 9.6
+     },
+     {
+      "kind": "person",
+      "label": "Maaroof Fakhri",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 6.079,
+       "rate": 0.918
+      },
+      "x": -11.21,
+      "y": 22.59
+     },
+     {
+      "kind": "person",
+      "label": "Max Bottega",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 0.16,
+       "rate": 0.828
+      },
+      "x": -22.57,
+      "y": 15.18
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 4.005,
+       "rate": 1.416
+      },
+      "x": 24.8,
+      "y": -18.15
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ]
+   }
+  },
+  {
    "uuid": "4c62fa76-53d4-4657-ae97-3356019b0b09",
    "id": "2293",
    "title": "Goblin Sushi",
@@ -173899,6 +174634,154 @@
      [
       3,
       7
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "5b50b10f-5290-4cf8-8d3d-75c8822eeb22",
+   "id": "2517",
+   "title": "Veyora",
+   "path": "/games/veyora",
+   "url": "https://swissgames.garden/games/veyora",
+   "year": null,
+   "first_release": {
+    "date": null,
+    "platform": "Windows",
+    "state": "development"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/Veyora00.jpg?h=46a8a69d&itok=F73D6ker",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/Veyora00.jpg?h=46a8a69d&itok=DrclGnZR",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/Veyora00.jpg?itok=aQVagMBm"
+   },
+   "releases": [
+    {
+     "date": null,
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "development"
+    }
+   ],
+   "studios": [
+    "JEP Schweiz"
+   ],
+   "people": [
+    "Christoph Marti",
+    "Christoph Marti"
+   ],
+   "cantons": [
+    "Solothurn"
+   ],
+   "locations": [
+    "Biberist"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Exploration"
+   ],
+   "languages": [
+    "English",
+    "German"
+   ],
+   "completeness": 6641,
+   "constellation": {
+    "v": 4,
+    "cx": 0.3501,
+    "cy": 0.2278,
+    "shine": 1.0,
+    "near": 0.763,
+    "extent": 33.51,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Veyora",
+      "parent": null,
+      "main": true,
+      "r": 3.25,
+      "twinkle": {
+       "phase": 5.436,
+       "rate": 1.58
+      },
+      "x": -5.24,
+      "y": 2.2
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": null,
+      "state": "development",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 4.101,
+       "rate": 1.548
+      },
+      "x": -10.06,
+      "y": 17.46
+     },
+     {
+      "kind": "studio",
+      "label": "JEP Schweiz",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 2.808,
+       "rate": 0.487
+      },
+      "x": 7.91,
+      "y": -17.88
+     },
+     {
+      "kind": "person",
+      "label": "Christoph Marti",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 5.568,
+       "rate": 0.745
+      },
+      "x": 15.9,
+      "y": -28.13
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 4.005,
+       "rate": 1.228
+      },
+      "x": -8.51,
+      "y": 26.33
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
      ]
     ]
    }
@@ -186427,6 +187310,134 @@
    }
   },
   {
+   "uuid": "b616c364-b391-473a-87ac-88a7e60ce2c4",
+   "id": "2519",
+   "title": "Idle Dig",
+   "path": "/games/idle-dig",
+   "url": "https://swissgames.garden/games/idle-dig",
+   "year": null,
+   "first_release": {
+    "date": null,
+    "platform": "Windows",
+    "state": "development"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/IdleDig00.jpg?h=d1cb525d&itok=jQwm9LRV",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/IdleDig00.jpg?h=d1cb525d&itok=gQrlTeMT",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/IdleDig00.jpg?itok=5vmOrdGc"
+   },
+   "releases": [
+    {
+     "date": null,
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "development"
+    }
+   ],
+   "studios": [
+    "Wizamin"
+   ],
+   "people": [],
+   "cantons": [
+    "Zürich"
+   ],
+   "locations": [
+    "Zürich"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Casual"
+   ],
+   "languages": [
+    "English"
+   ],
+   "completeness": 5631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8681,
+    "cy": 0.556,
+    "shine": 1.0,
+    "near": 0.647,
+    "extent": 29.54,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Idle Dig",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 5.844,
+       "rate": 1.486
+      },
+      "x": -5.02,
+      "y": 0.55
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": null,
+      "state": "development",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 2.762,
+       "rate": 1.09
+      },
+      "x": 9.23,
+      "y": 7.82
+     },
+     {
+      "kind": "studio",
+      "label": "Wizamin",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 4.92,
+       "rate": 1.248
+      },
+      "x": -22.45,
+      "y": -15.95
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 1.342,
+       "rate": 0.506
+      },
+      "x": 18.23,
+      "y": 7.59
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   }
+  },
+  {
    "uuid": "b699747b-21a8-4d2d-8448-820cfa4f651c",
    "id": "2104",
    "title": "Tiles of Grimmwoods",
@@ -188652,6 +189663,189 @@
      [
       0,
       3
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "c679b754-af15-4db2-8d2d-449604c8ff7c",
+   "id": "2514",
+   "title": "Protocol: Best of Luck",
+   "path": "/games/protocol-best-luck",
+   "url": "https://swissgames.garden/games/protocol-best-luck",
+   "year": null,
+   "first_release": {
+    "date": null,
+    "platform": "Windows",
+    "state": "development"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/ProtocolBestOfLuck01.jpg?h=c0682165&itok=SCKZ2ijJ",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/ProtocolBestOfLuck01.jpg?h=c0682165&itok=Ug0d5NJ3",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/ProtocolBestOfLuck01.jpg?itok=4P9JKUJi"
+   },
+   "releases": [
+    {
+     "date": null,
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "development"
+    }
+   ],
+   "studios": [
+    "Naraven Games"
+   ],
+   "people": [
+    "Julia Jeanneret",
+    "Maxime Raymond",
+    "Isabelle Roesch",
+    "Julia Jeanneret",
+    "Maxime Raymond",
+    "Isabelle Roesch"
+   ],
+   "cantons": [
+    "Neuchâtel",
+    "Foreign"
+   ],
+   "locations": [],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Puzzle",
+    "Exploration"
+   ],
+   "languages": [
+    "English"
+   ],
+   "completeness": 6621,
+   "constellation": {
+    "v": 4,
+    "cx": 0.6467,
+    "cy": 0.9721,
+    "shine": 1.0,
+    "near": 0.761,
+    "extent": 32.38,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Protocol: Best of Luck",
+      "parent": null,
+      "main": true,
+      "r": 3.6,
+      "twinkle": {
+       "phase": 3.411,
+       "rate": 1.372
+      },
+      "x": 7.43,
+      "y": -12.58
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": null,
+      "state": "development",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 1.489,
+       "rate": 0.875
+      },
+      "x": 12.87,
+      "y": -27.63
+     },
+     {
+      "kind": "studio",
+      "label": "Naraven Games",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 3.078,
+       "rate": 0.691
+      },
+      "x": -3.01,
+      "y": 9.03
+     },
+     {
+      "kind": "person",
+      "label": "Julia Jeanneret",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 2.353,
+       "rate": 1.481
+      },
+      "x": 0.58,
+      "y": 21.52
+     },
+     {
+      "kind": "person",
+      "label": "Maxime Raymond",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 0.847,
+       "rate": 1.388
+      },
+      "x": -7.22,
+      "y": 21.33
+     },
+     {
+      "kind": "person",
+      "label": "Isabelle Roesch",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 0.079,
+       "rate": 0.852
+      },
+      "x": -15.8,
+      "y": 11.35
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 2.828,
+       "rate": 0.9
+      },
+      "x": 5.14,
+      "y": -23.03
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      1,
+      6
      ]
     ]
    }
