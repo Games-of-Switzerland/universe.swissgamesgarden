@@ -1,6 +1,6 @@
 {
  "algorithm_version": 4,
- "updated": "2026-12-07T16:46:00Z",
+ "updated": "2026-12-21T12:46:48Z",
  "params": {
   "3": {
    "anchor_candidates": 5,
@@ -146377,6 +146377,174 @@
    }
   },
   {
+   "uuid": "14c5d6d5-da35-4c78-aba6-8f9faa884bf8",
+   "id": "2535",
+   "title": "Metacube: Quantum Resistance",
+   "path": "/games/metacube-quantum-resistance",
+   "url": "https://swissgames.garden/games/metacube-quantum-resistance",
+   "year": 2025,
+   "first_release": {
+    "date": "2025-04-05",
+    "platform": "Browser",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/MetacubeQuantumResistance01.png?h=d1cb525d&itok=WMLO4rX2",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/MetacubeQuantumResistance01.png?h=d1cb525d&itok=d5AYN5pM",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/MetacubeQuantumResistance01.png?itok=T485fXVm"
+   },
+   "releases": [
+    {
+     "date": "2025-04-05",
+     "platform": "Browser",
+     "slug": "browser",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "Clashware"
+   ],
+   "people": [
+    "Kamyar Taher",
+    "Nils Delage",
+    "Bastien Faivre",
+    "Kamyar Taher",
+    "Nils Delage",
+    "Bastien Faivre"
+   ],
+   "cantons": [
+    "Vaud"
+   ],
+   "locations": [
+    "Lausanne"
+   ],
+   "stores": [],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "MMO"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish"
+   ],
+   "completeness": 9531,
+   "constellation": {
+    "v": 4,
+    "cx": 0.2509,
+    "cy": 0.5324,
+    "shine": 1.0,
+    "near": 1.0,
+    "extent": 35.09,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Metacube: Quantum Resistance",
+      "parent": null,
+      "main": true,
+      "r": 3.6,
+      "twinkle": {
+       "phase": 5.088,
+       "rate": 1.506
+      },
+      "x": 16.23,
+      "y": -7.96
+     },
+     {
+      "kind": "platform",
+      "label": "Browser",
+      "family": "browser",
+      "date": "2025-04-05",
+      "state": "released",
+      "parent": 0,
+      "r": 1.3,
+      "twinkle": {
+       "phase": 2.161,
+       "rate": 1.164
+      },
+      "x": 28.29,
+      "y": -18.48
+     },
+     {
+      "kind": "studio",
+      "label": "Clashware",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 6.081,
+       "rate": 1.296
+      },
+      "x": -4.84,
+      "y": 3.53
+     },
+     {
+      "kind": "person",
+      "label": "Kamyar Taher",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 0.446,
+       "rate": 0.628
+      },
+      "x": -6.14,
+      "y": 16.46
+     },
+     {
+      "kind": "person",
+      "label": "Nils Delage",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 4.339,
+       "rate": 0.927
+      },
+      "x": -16.91,
+      "y": 8.36
+     },
+     {
+      "kind": "person",
+      "label": "Bastien Faivre",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 5.499,
+       "rate": 1.459
+      },
+      "x": -16.63,
+      "y": -1.94
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ]
+    ]
+   }
+  },
+  {
    "uuid": "1b3b913b-bdc0-4c06-ba9e-a377ede72f85",
    "id": "1778",
    "title": "Grubby Fingers",
@@ -156163,6 +156331,210 @@
    }
   },
   {
+   "uuid": "5c082a06-1518-497b-b7ef-ad1b6a094aaa",
+   "id": "2529",
+   "title": "Museum Detective",
+   "path": "/games/museum-detective",
+   "url": "https://swissgames.garden/games/museum-detective",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-12-01",
+    "platform": "Browser",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/MuseumDetective00.png?h=583c6f74&itok=iMhtmJdg",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/MuseumDetective00.png?h=583c6f74&itok=ZYkbweFp",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/MuseumDetective00.png?itok=idza8cAm"
+   },
+   "releases": [
+    {
+     "date": "2026-12-01",
+     "platform": "Browser",
+     "slug": "browser",
+     "state": "released"
+    },
+    {
+     "date": "2026-12-01",
+     "platform": "iOS",
+     "slug": "ios",
+     "state": "released"
+    },
+    {
+     "date": "2026-12-01",
+     "platform": "Windows Phone",
+     "slug": "windows_phone",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "benaapps"
+   ],
+   "people": [],
+   "cantons": [
+    "Zürich"
+   ],
+   "locations": [
+    "Winterthur"
+   ],
+   "stores": [
+    "apple_store",
+    "google_play_store"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Exploration"
+   ],
+   "languages": [
+    "German",
+    "English",
+    "French",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Arabic",
+    "Simplified Chinese",
+    "Japanese",
+    "Korean"
+   ],
+   "completeness": 5631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8652,
+    "cy": 0.2048,
+    "shine": 1.0,
+    "near": 0.647,
+    "extent": 28.86,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Museum Detective",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 3.539,
+       "rate": 0.934
+      },
+      "x": -2.36,
+      "y": -5.42
+     },
+     {
+      "kind": "platform",
+      "label": "Browser",
+      "family": "browser",
+      "date": "2026-12-01",
+      "state": "released",
+      "parent": 0,
+      "r": 1.3,
+      "twinkle": {
+       "phase": 4.401,
+       "rate": 1.301
+      },
+      "x": -13.61,
+      "y": 5.96
+     },
+     {
+      "kind": "platform",
+      "label": "iOS",
+      "family": "mobile",
+      "date": "2026-12-01",
+      "state": "released",
+      "parent": 1,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 0.817,
+       "rate": 0.429
+      },
+      "x": 0.82,
+      "y": 12.87
+     },
+     {
+      "kind": "platform",
+      "label": "Windows Phone",
+      "family": "mobile",
+      "date": "2026-12-01",
+      "state": "released",
+      "parent": 2,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 3.366,
+       "rate": 0.97
+      },
+      "x": 15.29,
+      "y": 6.04
+     },
+     {
+      "kind": "studio",
+      "label": "benaapps",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 0.855,
+       "rate": 0.935
+      },
+      "x": 14.18,
+      "y": -22.81
+     },
+     {
+      "kind": "store",
+      "label": "apple store",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 0.207,
+       "rate": 1.432
+      },
+      "x": -9.84,
+      "y": -2.21
+     },
+     {
+      "kind": "store",
+      "label": "google play store",
+      "parent": 2,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 4.512,
+       "rate": 0.581
+      },
+      "x": -4.45,
+      "y": 5.58
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   }
+  },
+  {
    "uuid": "6c1102fc-6e58-4567-ac9c-0a6ee37cdf55",
    "id": "2294",
    "title": "Excremental Game",
@@ -157404,6 +157776,185 @@
      [
       1,
       4
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "866d0598-eb12-4696-a9cb-4b7142fa3ea7",
+   "id": "2532",
+   "title": "Chain Detonator",
+   "path": "/games/chain-detonator",
+   "url": "https://swissgames.garden/games/chain-detonator",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-12-18",
+    "platform": "Linux",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/ChainDetonator00.jpg?h=46a8a69d&itok=5ILkGv7e",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/ChainDetonator00.jpg?h=46a8a69d&itok=KpAuzdck",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/ChainDetonator00.jpg?itok=u4d0uCo7"
+   },
+   "releases": [
+    {
+     "date": "2026-12-18",
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "released"
+    },
+    {
+     "date": "2026-12-18",
+     "platform": "Linux",
+     "slug": "linux",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "NovaTool"
+   ],
+   "people": [
+    "Mehdi El-Filahi",
+    "Mehdi El-Filahi"
+   ],
+   "cantons": [
+    "Vaud"
+   ],
+   "locations": [
+    "Moudon"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Arcade"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Japanese",
+    "Korean",
+    "Russian",
+    "Simplified Chinese"
+   ],
+   "completeness": 6641,
+   "constellation": {
+    "v": 4,
+    "cx": 0.94,
+    "cy": 0.9569,
+    "shine": 1.0,
+    "near": 0.763,
+    "extent": 34.76,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Chain Detonator",
+      "parent": null,
+      "main": true,
+      "r": 3.25,
+      "twinkle": {
+       "phase": 0.164,
+       "rate": 0.562
+      },
+      "x": -1.86,
+      "y": 3.29
+     },
+     {
+      "kind": "platform",
+      "label": "Linux",
+      "family": "pc",
+      "date": "2026-12-18",
+      "state": "released",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 5.211,
+       "rate": 1.233
+      },
+      "x": -13.21,
+      "y": 14.58
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": "2026-12-18",
+      "state": "released",
+      "parent": 1,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 2.522,
+       "rate": 1.357
+      },
+      "x": -24.0,
+      "y": 2.77
+     },
+     {
+      "kind": "studio",
+      "label": "NovaTool",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 4.487,
+       "rate": 0.403
+      },
+      "x": 17.87,
+      "y": -10.37
+     },
+     {
+      "kind": "person",
+      "label": "Mehdi El-Filahi",
+      "parent": 3,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 6.178,
+       "rate": 0.778
+      },
+      "x": 27.91,
+      "y": -18.63
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 0.523,
+       "rate": 0.958
+      },
+      "x": -6.7,
+      "y": 8.37
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      1,
+      5
      ]
     ]
    }
@@ -159869,6 +160420,210 @@
    }
   },
   {
+   "uuid": "d9897bdd-44c3-483c-9559-97a0e2423d8b",
+   "id": "2527",
+   "title": "Station Detective",
+   "path": "/games/station-detective",
+   "url": "https://swissgames.garden/games/station-detective",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-11-01",
+    "platform": "Browser",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/StationDetective01.png?h=cb52018c&itok=vW4Ki5_V",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/StationDetective01.png?h=cb52018c&itok=13pJPVGi",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/StationDetective01.png?itok=M63x2liN"
+   },
+   "releases": [
+    {
+     "date": "2026-11-01",
+     "platform": "iOS",
+     "slug": "ios",
+     "state": "released"
+    },
+    {
+     "date": "2026-11-01",
+     "platform": "Windows Phone",
+     "slug": "windows_phone",
+     "state": "released"
+    },
+    {
+     "date": "2026-11-01",
+     "platform": "Browser",
+     "slug": "browser",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "benaapps"
+   ],
+   "people": [],
+   "cantons": [
+    "Zürich"
+   ],
+   "locations": [
+    "Winterthur"
+   ],
+   "stores": [
+    "apple_store",
+    "google_play_store"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Exploration"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Japanese",
+    "Simplified Chinese",
+    "Korean",
+    "Arabic"
+   ],
+   "completeness": 5631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8362,
+    "cy": 0.7006,
+    "shine": 1.0,
+    "near": 0.647,
+    "extent": 43.02,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Station Detective",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 4.417,
+       "rate": 0.542
+      },
+      "x": 8.36,
+      "y": -15.13
+     },
+     {
+      "kind": "platform",
+      "label": "Browser",
+      "family": "browser",
+      "date": "2026-11-01",
+      "state": "released",
+      "parent": 0,
+      "r": 1.3,
+      "twinkle": {
+       "phase": 3.807,
+       "rate": 1.31
+      },
+      "x": -0.16,
+      "y": -1.59
+     },
+     {
+      "kind": "platform",
+      "label": "iOS",
+      "family": "mobile",
+      "date": "2026-11-01",
+      "state": "released",
+      "parent": 1,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 2.475,
+       "rate": 1.165
+      },
+      "x": -6.06,
+      "y": 13.28
+     },
+     {
+      "kind": "platform",
+      "label": "Windows Phone",
+      "family": "mobile",
+      "date": "2026-11-01",
+      "state": "released",
+      "parent": 2,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 0.814,
+       "rate": 1.503
+      },
+      "x": -5.93,
+      "y": 29.28
+     },
+     {
+      "kind": "studio",
+      "label": "benaapps",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 3.791,
+       "rate": 0.756
+      },
+      "x": 14.87,
+      "y": -38.23
+     },
+     {
+      "kind": "store",
+      "label": "apple store",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 3.926,
+       "rate": 1.008
+      },
+      "x": -1.38,
+      "y": 7.33
+     },
+     {
+      "kind": "store",
+      "label": "google play store",
+      "parent": 2,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 1.649,
+       "rate": 1.349
+      },
+      "x": -9.68,
+      "y": 5.04
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   }
+  },
+  {
    "uuid": "d9a5a3d6-2c20-4f56-abad-f05eb6845381",
    "id": "2421",
    "title": "Playclette",
@@ -160256,6 +161011,116 @@
       },
       "x": -13.89,
       "y": -1.66
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "e917f0d2-6abc-4119-be0a-31563cec60ee",
+   "id": "2539",
+   "title": "Tower Defense World",
+   "path": "/games/tower-defense-world",
+   "url": "https://swissgames.garden/games/tower-defense-world",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-12-16",
+    "platform": "Browser",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/TowerDefenseWorld01.png?h=8e2f008b&itok=y2YUQaVN",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/TowerDefenseWorld01.png?h=8e2f008b&itok=H2_Igxdz",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/TowerDefenseWorld01.png?itok=TSA_zzSb"
+   },
+   "releases": [
+    {
+     "date": "2026-12-16",
+     "platform": "Browser",
+     "slug": "browser",
+     "state": "released"
+    }
+   ],
+   "studios": [],
+   "people": [
+    "Stefan Kloter"
+   ],
+   "cantons": [
+    "Basel-Stadt"
+   ],
+   "locations": [
+    "Basel"
+   ],
+   "stores": [],
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Tower Defense"
+   ],
+   "languages": [
+    "English"
+   ],
+   "completeness": 6532,
+   "constellation": {
+    "v": 4,
+    "cx": 0.9213,
+    "cy": 0.3482,
+    "shine": 1.0,
+    "near": 0.751,
+    "extent": 16.27,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Tower Defense World",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 0.766,
+       "rate": 1.197
+      },
+      "x": -1.21,
+      "y": 0.16
+     },
+     {
+      "kind": "platform",
+      "label": "Browser",
+      "family": "browser",
+      "date": "2026-12-16",
+      "state": "released",
+      "parent": 0,
+      "r": 1.3,
+      "twinkle": {
+       "phase": 5.364,
+       "rate": 1.165
+      },
+      "x": 13.47,
+      "y": 6.53
+     },
+     {
+      "kind": "person",
+      "label": "Stefan Kloter",
+      "parent": 0,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 3.306,
+       "rate": 0.898
+      },
+      "x": -12.25,
+      "y": -6.7
      }
     ],
     "links": [
@@ -173152,6 +174017,69 @@
    }
   },
   {
+   "uuid": "536363bc-c714-485c-899b-10476cfd43fc",
+   "id": "2528",
+   "title": "The Money Fresk",
+   "path": "/games/money-fresk",
+   "url": "https://swissgames.garden/games/money-fresk",
+   "year": null,
+   "first_release": {
+    "date": null,
+    "platform": null,
+    "state": null
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/TheMoneyFresk01.png?h=aa79c138&itok=57ztfejA",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/TheMoneyFresk01.png?h=aa79c138&itok=bP0KHaek",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/TheMoneyFresk01.png?itok=OyWFI1e5"
+   },
+   "releases": [],
+   "studios": [],
+   "people": [],
+   "cantons": [
+    "Vaud"
+   ],
+   "locations": [
+    "Yverdon-les-Bains"
+   ],
+   "stores": [],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [],
+   "languages": [
+    "French"
+   ],
+   "completeness": 2280,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8955,
+    "cy": 0.9564,
+    "shine": 1.0,
+    "near": 0.262,
+    "extent": 2.4,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "The Money Fresk",
+      "parent": null,
+      "main": true,
+      "r": 2.4,
+      "twinkle": {
+       "phase": 3.322,
+       "rate": 0.615
+      },
+      "x": 0.0,
+      "y": 0.0
+     }
+    ],
+    "links": []
+   }
+  },
+  {
    "uuid": "54e74968-30c2-4e08-bb7a-2a02077081ec",
    "id": "1439",
    "title": "Wizdom Academy",
@@ -181417,6 +182345,220 @@
      [
       1,
       3
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "88a51421-fa64-48b0-981c-48f31f658212",
+   "id": "2542",
+   "title": "Death On The Menu",
+   "path": "/games/death-menu",
+   "url": "https://swissgames.garden/games/death-menu",
+   "year": null,
+   "first_release": {
+    "date": null,
+    "platform": "Mac OS",
+    "state": "development"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/DeathOnTheMenu00.jpg?h=d1cb525d&itok=wxcH8Ew2",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/DeathOnTheMenu00.jpg?h=d1cb525d&itok=Pyw69CKc",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/DeathOnTheMenu00.jpg?itok=A0vIvhVC"
+   },
+   "releases": [
+    {
+     "date": null,
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "development"
+    },
+    {
+     "date": null,
+     "platform": "Mac OS",
+     "slug": "mac_os",
+     "state": "development"
+    }
+   ],
+   "studios": [
+    "Nuclear Pig"
+   ],
+   "people": [
+    "Julian K. Kennedy",
+    "Plume Oggier",
+    "Frédéric Cottier",
+    "Julian K. Kennedy",
+    "Plume Oggier",
+    "Frédéric Cottier"
+   ],
+   "cantons": [
+    "Vaud"
+   ],
+   "locations": [
+    "Lausanne"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Cooperation",
+    "3D"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Russian",
+    "Simplified Chinese"
+   ],
+   "completeness": 6631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.1161,
+    "cy": 0.6257,
+    "shine": 1.0,
+    "near": 0.762,
+    "extent": 80.43,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Death On The Menu",
+      "parent": null,
+      "main": true,
+      "r": 3.6,
+      "twinkle": {
+       "phase": 5.643,
+       "rate": 0.776
+      },
+      "x": 3.52,
+      "y": -1.55
+     },
+     {
+      "kind": "platform",
+      "label": "Mac OS",
+      "family": "pc",
+      "date": null,
+      "state": "development",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 3.586,
+       "rate": 0.507
+      },
+      "x": 15.83,
+      "y": -11.77
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": null,
+      "state": "development",
+      "parent": 1,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 3.826,
+       "rate": 1.412
+      },
+      "x": 51.26,
+      "y": -59.49
+     },
+     {
+      "kind": "studio",
+      "label": "Nuclear Pig",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 3.049,
+       "rate": 1.458
+      },
+      "x": -14.24,
+      "y": 14.6
+     },
+     {
+      "kind": "person",
+      "label": "Julian K. Kennedy",
+      "parent": 3,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 4.433,
+       "rate": 1.327
+      },
+      "x": -12.97,
+      "y": 27.54
+     },
+     {
+      "kind": "person",
+      "label": "Plume Oggier",
+      "parent": 3,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 0.762,
+       "rate": 1.529
+      },
+      "x": -24.94,
+      "y": 21.99
+     },
+     {
+      "kind": "person",
+      "label": "Frédéric Cottier",
+      "parent": 3,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 5.642,
+       "rate": 1.084
+      },
+      "x": -27.24,
+      "y": 14.86
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 2.042,
+       "rate": 1.293
+      },
+      "x": 8.79,
+      "y": -6.17
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      1,
+      7
      ]
     ]
    }
