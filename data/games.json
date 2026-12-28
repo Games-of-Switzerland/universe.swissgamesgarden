@@ -1,6 +1,6 @@
 {
  "algorithm_version": 4,
- "updated": "2026-12-21T12:46:48Z",
+ "updated": "2026-12-28T13:59:57Z",
  "params": {
   "3": {
    "anchor_candidates": 5,
@@ -153923,6 +153923,137 @@
    }
   },
   {
+   "uuid": "17863331-cacc-4dbc-b2b8-bbc926718f07",
+   "id": "2552",
+   "title": "Hop là-haut !",
+   "path": "/games/hop-la-haut",
+   "url": "https://swissgames.garden/games/hop-la-haut",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-12-13",
+    "platform": "Meta Quest 3",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/HopLaHaut01.png?h=22807dd5&itok=S7MSC9p4",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/HopLaHaut01.png?h=22807dd5&itok=G7WGVJA8",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/HopLaHaut01.png?itok=fDM1iwSF"
+   },
+   "releases": [
+    {
+     "date": "2026-12-13",
+     "platform": "Meta Quest 3",
+     "slug": "Meta Quest 3",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "VR Perception"
+   ],
+   "people": [
+    "Mickaël Dailly",
+    "Mickaël Dailly"
+   ],
+   "cantons": [
+    "Zürich"
+   ],
+   "locations": [
+    "Greifensee"
+   ],
+   "stores": [],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Exploration"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "German"
+   ],
+   "completeness": 7531,
+   "constellation": {
+    "v": 4,
+    "cx": 0.927,
+    "cy": 0.8364,
+    "shine": 1.0,
+    "near": 0.866,
+    "extent": 28.99,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Hop là-haut !",
+      "parent": null,
+      "main": true,
+      "r": 3.25,
+      "twinkle": {
+       "phase": 6.033,
+       "rate": 0.581
+      },
+      "x": 5.64,
+      "y": -9.77
+     },
+     {
+      "kind": "platform",
+      "label": "Meta Quest 3",
+      "family": "vr",
+      "date": "2026-12-13",
+      "state": "released",
+      "parent": 0,
+      "r": 1.8,
+      "twinkle": {
+       "phase": 1.288,
+       "rate": 0.717
+      },
+      "x": 11.29,
+      "y": -24.74
+     },
+     {
+      "kind": "studio",
+      "label": "VR Perception",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 2.995,
+       "rate": 1.139
+      },
+      "x": -5.75,
+      "y": 11.36
+     },
+     {
+      "kind": "person",
+      "label": "Mickaël Dailly",
+      "parent": 2,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 6.021,
+       "rate": 0.825
+      },
+      "x": -11.19,
+      "y": 23.16
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   }
+  },
+  {
    "uuid": "1d66098e-7f66-4b37-8b60-d46c09935fdb",
    "id": "2480",
    "title": "Power Plant Panic",
@@ -157275,6 +157406,388 @@
      [
       1,
       7
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "78143ef1-be25-4f68-becc-85d8b5013927",
+   "id": "2553",
+   "title": "Screen Stocks",
+   "path": "/games/screen-stocks",
+   "url": "https://swissgames.garden/games/screen-stocks",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-10-27",
+    "platform": "Mac OS",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/ScreenStocks01.jpg?h=46a8a69d&itok=iLkP2ToO",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/ScreenStocks01.jpg?h=46a8a69d&itok=fkxohqj1",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/ScreenStocks01.jpg?itok=JzYjhVrg"
+   },
+   "releases": [
+    {
+     "date": "2026-10-27",
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "released"
+    },
+    {
+     "date": "2026-10-27",
+     "platform": "Mac OS",
+     "slug": "mac_os",
+     "state": "released"
+    }
+   ],
+   "studios": [
+    "Conradical Games"
+   ],
+   "people": [
+    "Conrad Grindheim",
+    "Conrad Grindheim"
+   ],
+   "cantons": [
+    "Valais"
+   ],
+   "locations": [
+    "Bagnes"
+   ],
+   "stores": [
+    "steam"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Simulation"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Japanese",
+    "Korean",
+    "Brazilian Portuguese",
+    "Russian",
+    "Ukrainian",
+    "Traditional Chinese",
+    "Simplified Chinese"
+   ],
+   "completeness": 6641,
+   "constellation": {
+    "v": 4,
+    "cx": 0.7583,
+    "cy": 0.73,
+    "shine": 1.0,
+    "near": 0.763,
+    "extent": 35.76,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Screen Stocks",
+      "parent": null,
+      "main": true,
+      "r": 3.25,
+      "twinkle": {
+       "phase": 2.141,
+       "rate": 1.209
+      },
+      "x": -0.64,
+      "y": 4.29
+     },
+     {
+      "kind": "platform",
+      "label": "Mac OS",
+      "family": "pc",
+      "date": "2026-10-27",
+      "state": "released",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 1.061,
+       "rate": 1.247
+      },
+      "x": -15.89,
+      "y": 9.13
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": "2026-10-27",
+      "state": "released",
+      "parent": 1,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 5.373,
+       "rate": 0.969
+      },
+      "x": -28.96,
+      "y": -0.09
+     },
+     {
+      "kind": "studio",
+      "label": "Conradical Games",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 3.122,
+       "rate": 0.828
+      },
+      "x": 20.98,
+      "y": -6.14
+     },
+     {
+      "kind": "person",
+      "label": "Conrad Grindheim",
+      "parent": 3,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 5.678,
+       "rate": 1.257
+      },
+      "x": 32.03,
+      "y": -12.98
+     },
+     {
+      "kind": "store",
+      "label": "steam",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 2.33,
+       "rate": 0.419
+      },
+      "x": -7.53,
+      "y": 5.8
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "7ce8db2e-b264-4eb1-8474-56b8dae25f9b",
+   "id": "2545",
+   "title": "SwissLord",
+   "path": "/games/swisslord",
+   "url": "https://swissgames.garden/games/swisslord",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-11-10",
+    "platform": "Browser",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/SwissLord_01.png?h=6d0b70e3&itok=_Z3Ssy0N",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/SwissLord_01.png?h=6d0b70e3&itok=aYfSoOfY",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/SwissLord_01.png?itok=nfy_O8RD"
+   },
+   "releases": [
+    {
+     "date": "2026-11-10",
+     "platform": "Browser",
+     "slug": "browser",
+     "state": "released"
+    },
+    {
+     "date": "2026-11-16",
+     "platform": "Windows Phone",
+     "slug": "windows_phone",
+     "state": "released"
+    },
+    {
+     "date": null,
+     "platform": "iOS",
+     "slug": "ios",
+     "state": "development"
+    }
+   ],
+   "studios": [
+    "Mont3 Suisse"
+   ],
+   "people": [
+    "Paolo Montemurro",
+    "Paolo Montemurro"
+   ],
+   "cantons": [
+    "Ticino"
+   ],
+   "locations": [
+    "Lugano"
+   ],
+   "stores": [
+    "google_play_store"
+   ],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Strategy"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Italian",
+    "German"
+   ],
+   "completeness": 7631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8113,
+    "cy": 0.583,
+    "shine": 1.0,
+    "near": 0.877,
+    "extent": 60.69,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "SwissLord",
+      "parent": null,
+      "main": true,
+      "r": 3.25,
+      "twinkle": {
+       "phase": 2.365,
+       "rate": 1.506
+      },
+      "x": -13.55,
+      "y": 8.04
+     },
+     {
+      "kind": "platform",
+      "label": "Browser",
+      "family": "browser",
+      "date": "2026-11-10",
+      "state": "released",
+      "parent": 0,
+      "r": 1.3,
+      "twinkle": {
+       "phase": 0.301,
+       "rate": 1.158
+      },
+      "x": -25.53,
+      "y": -2.56
+     },
+     {
+      "kind": "platform",
+      "label": "Windows Phone",
+      "family": "mobile",
+      "date": "2026-11-16",
+      "state": "released",
+      "parent": 1,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 4.12,
+       "rate": 1.086
+      },
+      "x": -9.14,
+      "y": -26.26
+     },
+     {
+      "kind": "platform",
+      "label": "iOS",
+      "family": "mobile",
+      "date": null,
+      "state": "development",
+      "parent": 2,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 2.203,
+       "rate": 0.891
+      },
+      "x": 50.08,
+      "y": -31.37
+     },
+     {
+      "kind": "studio",
+      "label": "Mont3 Suisse",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 4.549,
+       "rate": 0.638
+      },
+      "x": 3.89,
+      "y": 24.53
+     },
+     {
+      "kind": "person",
+      "label": "Paolo Montemurro",
+      "parent": 4,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 1.955,
+       "rate": 1.599
+      },
+      "x": 11.98,
+      "y": 34.7
+     },
+     {
+      "kind": "store",
+      "label": "google play store",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 4.212,
+       "rate": 1.531
+      },
+      "x": -17.74,
+      "y": -7.06
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      6
      ]
     ]
    }
@@ -160909,6 +161422,159 @@
      ],
      [
       0,
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "e34aef8c-3a9d-4cad-b7dd-f8b29c365c8a",
+   "id": "2549",
+   "title": "Hermelin Race",
+   "path": "/games/hermelin-race",
+   "url": "https://swissgames.garden/games/hermelin-race",
+   "year": 2026,
+   "first_release": {
+    "date": "2026-12-14",
+    "platform": "iOS",
+    "state": "released"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/HermelinRace01.jpg?h=b34f0d68&itok=29LKdorb",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/HermelinRace01.jpg?h=b34f0d68&itok=41ExQzn6",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/HermelinRace01.jpg?itok=s4F9X9-c"
+   },
+   "releases": [
+    {
+     "date": "2026-12-14",
+     "platform": "iOS",
+     "slug": "ios",
+     "state": "released"
+    },
+    {
+     "date": null,
+     "platform": "Windows Phone",
+     "slug": "windows_phone",
+     "state": "development"
+    }
+   ],
+   "studios": [],
+   "people": [
+    "Karin Richner"
+   ],
+   "cantons": [
+    "Aargau"
+   ],
+   "locations": [
+    "Aarau"
+   ],
+   "stores": [
+    "apple_store"
+   ],
+   "players": {
+    "min": 1,
+    "max": 1
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [
+    "Casual"
+   ],
+   "languages": [
+    "English"
+   ],
+   "completeness": 6631,
+   "constellation": {
+    "v": 4,
+    "cx": 0.8867,
+    "cy": 0.0344,
+    "shine": 1.0,
+    "near": 0.762,
+    "extent": 58.48,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Hermelin Race",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 2.669,
+       "rate": 1.037
+      },
+      "x": -18.06,
+      "y": -4.86
+     },
+     {
+      "kind": "platform",
+      "label": "iOS",
+      "family": "mobile",
+      "date": "2026-12-14",
+      "state": "released",
+      "parent": 0,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 0.524,
+       "rate": 0.6
+      },
+      "x": -2.44,
+      "y": -1.39
+     },
+     {
+      "kind": "platform",
+      "label": "Windows Phone",
+      "family": "mobile",
+      "date": null,
+      "state": "development",
+      "parent": 1,
+      "r": 1.6,
+      "twinkle": {
+       "phase": 1.3,
+       "rate": 1.293
+      },
+      "x": 56.67,
+      "y": 4.9
+     },
+     {
+      "kind": "person",
+      "label": "Karin Richner",
+      "parent": 0,
+      "r": 1.2,
+      "twinkle": {
+       "phase": 1.474,
+       "rate": 0.862
+      },
+      "x": -31.02,
+      "y": -5.82
+     },
+     {
+      "kind": "store",
+      "label": "apple store",
+      "parent": 1,
+      "r": 0.9,
+      "twinkle": {
+       "phase": 0.722,
+       "rate": 0.953
+      },
+      "x": -5.17,
+      "y": 7.19
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
       4
      ]
     ]
@@ -194309,6 +194975,115 @@
      [
       1,
       5
+     ]
+    ]
+   }
+  },
+  {
+   "uuid": "dd48952f-4180-4a7e-bf3f-a19f9ac23906",
+   "id": "2547",
+   "title": "Zubrot",
+   "path": "/games/zubrot",
+   "url": "https://swissgames.garden/games/zubrot",
+   "year": null,
+   "first_release": {
+    "date": null,
+    "platform": "Windows",
+    "state": "development"
+   },
+   "cover": {
+    "thumb": "https://api.swissgames.garden/sites/default/files/styles/3x2_330x220/public/games/2026-12/Zubrot00.png?h=c673cd1c&itok=WRFIlnKm",
+    "large": "https://api.swissgames.garden/sites/default/files/styles/3x2_660x440/public/games/2026-12/Zubrot00.png?h=c673cd1c&itok=XBU6MC4F",
+    "placeholder": "https://api.swissgames.garden/sites/default/files/styles/placeholder_30x30/public/games/2026-12/Zubrot00.png?itok=KQpkEwQ0"
+   },
+   "releases": [
+    {
+     "date": null,
+     "platform": "Windows",
+     "slug": "windows",
+     "state": "development"
+    }
+   ],
+   "studios": [
+    "SLB Marketing and Studios"
+   ],
+   "people": [],
+   "cantons": [
+    "Basel-Stadt"
+   ],
+   "locations": [
+    "Basel"
+   ],
+   "stores": [],
+   "players": {
+    "min": null,
+    "max": null
+   },
+   "is_sensitive": false,
+   "awards": [],
+   "genres": [],
+   "languages": [
+    "English",
+    "German"
+   ],
+   "completeness": 6540,
+   "constellation": {
+    "v": 4,
+    "cx": 0.3608,
+    "cy": 0.8598,
+    "shine": 1.0,
+    "near": 0.752,
+    "extent": 23.21,
+    "stars": [
+     {
+      "kind": "game",
+      "label": "Zubrot",
+      "parent": null,
+      "main": true,
+      "r": 3.0,
+      "twinkle": {
+       "phase": 0.498,
+       "rate": 1.5
+      },
+      "x": -1.25,
+      "y": 2.84
+     },
+     {
+      "kind": "platform",
+      "label": "Windows",
+      "family": "pc",
+      "date": null,
+      "state": "development",
+      "parent": 0,
+      "r": 1.9,
+      "twinkle": {
+       "phase": 3.381,
+       "rate": 0.698
+      },
+      "x": 2.74,
+      "y": 18.33
+     },
+     {
+      "kind": "studio",
+      "label": "SLB Marketing and Studios",
+      "parent": 0,
+      "r": 2.0,
+      "twinkle": {
+       "phase": 2.89,
+       "rate": 1.345
+      },
+      "x": -1.49,
+      "y": -21.16
+     }
+    ],
+    "links": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
      ]
     ]
    }
